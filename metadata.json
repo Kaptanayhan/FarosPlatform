@@ -1,0 +1,5 @@
+{
+  "name": "FarosPlatform",
+  "description": "Multi-tenant SaaS platform with OData v4 API, JWT authentication, document sequencing, and React UI.",
+  "requestFramePermissions": []
+}
