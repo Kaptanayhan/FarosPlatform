@@ -1,0 +1,14 @@
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.dbmdl
+appsettings.Development.json
+
+# Node / React / Vite
+node_modules/
+dist/
+.env
+.env.local
